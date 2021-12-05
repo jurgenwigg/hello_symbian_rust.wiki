@@ -8,8 +8,6 @@
 
 ### Software:
 1. Belle SDK with offline QtSDK v1.2.1 (which has Anna only by default)
-    1. Open C/C++ plugin
-
     1. offline QtSDK v1.2.1 incl. all Symbian Tools and Anna SDK
     https://katastrophos.net/symbian/mirrors/delight/SDKs/QtSdk-offline-win-x86-v1.2.1.exe
     2.  Belle Qt SDK backup
